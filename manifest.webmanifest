@@ -1,0 +1,17 @@
+{
+  "name": "Fielding's Diet",
+  "short_name": "Fielding",
+  "description": "A simple mobile diet and meal log.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f8f7",
+  "theme_color": "#2f855a",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
